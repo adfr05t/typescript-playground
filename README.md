@@ -1,0 +1,1 @@
+This project is a home for miscellaneous Typescript examples and experiments.
